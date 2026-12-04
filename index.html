@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grace Kaisai Saigilu | Web Developer</title>
-<meta name="description" content="Portfolio of Grace Kaisai Saigilu, an ICT student and aspiring web developer building with HTML, CSS, JavaScript and React.">
+<meta name="description" content="Portfolio of Grace Kaisai Saigilu, an ICT student at ICS Technical College and a programming student at IYF Weekend Academy.">
 <style>
   :root {
     --bg: #f3f5fb;
@@ -60,6 +60,17 @@
   section { padding: 36px 0; border-top: 1px solid var(--line); }
   h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 0 0 16px; }
 
+  .about-grid { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 20px; }
+  .about-grid img {
+    width: 120px; height: 120px; flex-shrink: 0;
+    object-fit: cover; border-radius: 50%;
+    border: 2px solid var(--line);
+  }
+  .about-grid p { margin: 0; }
+  @media (max-width: 480px) {
+    .about-grid { flex-direction: column; }
+  }
+
   .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
   .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 0.95rem; }
 
@@ -72,6 +83,7 @@
   .stack { font-size: 0.88rem; color: var(--muted); }
 
   .contact a { color: var(--accent); font-weight: 600; }
+  .contact p { margin: 0 0 8px; }
   footer { color: var(--muted); font-size: 0.88rem; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -90,14 +102,17 @@
   <main>
     <div class="hero">
       <h1>I build websites people can use.</h1>
-      <p>I'm Grace, an ICT student in Kenya and an aspiring web developer. I'm learning to build responsive web apps with HTML, CSS, JavaScript and React.</p>
+      <p>I'm Grace, an ICT student at ICS Technical College and a programming student at IYF Weekend Academy, based in Kenya. I'm learning to build responsive web apps with HTML, CSS, JavaScript and React.</p>
       <a class="btn" href="#projects">See my projects</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
 
     <section id="about">
       <h2>About me</h2>
-      <p>I'm studying web development at IYF Weekend Academy. I enjoy turning an idea into a working page, and I work with a team on GitHub using branches, pull requests and code reviews.</p>
+      <div class="about-grid">
+        <img src="photo.jpg" alt="Photo of Grace Kaisai Saigilu">
+        <p>Hi, I'm Grace. I'm studying ICT at ICS Technical College and programming at IYF Weekend Academy. I enjoy turning an idea into a working page, and I work with a team on GitHub using branches, pull requests and code reviews.</p>
+      </div>
       <ul class="skills" aria-label="Skills">
         <li>HTML</li>
         <li>CSS</li>
@@ -127,7 +142,9 @@
 
     <section id="contact" class="contact">
       <h2>Contact</h2>
-      <p>Want to work together or just say hello? Find me on <a href="https://github.com/gracesaigilu">GitHub</a>.</p>
+      <p>Want to work together or just say hello? Reach me here:</p>
+      <p>Email: <a href="mailto:kaisaigrace50@gmail.com">kaisaigrace50@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/gracesaigilu">github.com/gracesaigilu</a></p>
     </section>
   </main>
 
@@ -135,3 +152,4 @@
 </div>
 </body>
 </html>
+
