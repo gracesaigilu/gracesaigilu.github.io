@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grace Kaisai Saigilu | Web Developer</title>
+<meta name="description" content="Portfolio of Grace Kaisai Saigilu, an ICT student and aspiring web developer building with HTML, CSS, JavaScript and React.">
+<style>
+  :root {
+    --bg: #f3f5fb;
+    --ink: #14232e;
+    --muted: #55656f;
+    --line: #cdd5e3;
+    --accent: #2740d8;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101722;
+      --ink: #e8edf5;
+      --muted: #9aa8b8;
+      --line: #263447;
+      --accent: #8fa2ff;
+      --accent-ink: #101722;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px 64px; }
+  header.top {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 0; border-bottom: 1px solid var(--line);
+  }
+  header.top strong { font-size: 1rem; }
+  nav a { margin-left: 16px; color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  .hero { padding: 64px 0 40px; }
+  .hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 9vw, 3.8rem);
+    line-height: 1.1; margin: 0 0 20px; font-weight: 700;
+  }
+  .hero p { font-size: 1.15rem; max-width: 34em; margin: 0 0 24px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 8px;
+    background: var(--accent); color: var(--accent-ink);
+    text-decoration: none; font-weight: 600; margin: 0 10px 10px 0;
+  }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 0 0 16px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 0.95rem; }
+
+  .project { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .project:last-child { border-bottom: 0; }
+  .project h3 { margin: 0 0 4px; font-size: 1.1rem; }
+  .project p { margin: 0 0 8px; color: var(--muted); }
+  .project a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .project a:hover { text-decoration: underline; }
+  .stack { font-size: 0.88rem; color: var(--muted); }
+
+  .contact a { color: var(--accent); font-weight: 600; }
+  footer { color: var(--muted); font-size: 0.88rem; padding-top: 24px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <strong>Grace Kaisai Saigilu</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>I build websites people can use.</h1>
+      <p>I'm Grace, an ICT student in Kenya and an aspiring web developer. I'm learning to build responsive web apps with HTML, CSS, JavaScript and React.</p>
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I'm studying web development at IYF Weekend Academy. I enjoy turning an idea into a working page, and I work with a team on GitHub using branches, pull requests and code reviews.</p>
+      <ul class="skills" aria-label="Skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>RentSmart house listings</h3>
+        <p>A posts page where people can browse vacant houses, search by area, and post a new listing with photo, bedrooms, rent and contact.</p>
+        <p class="stack">React, CSS, useState</p>
+        <a href="https://github.com/gracesaigilu/iyf-s12-communityhub-team-gracesaigilu">View the code on GitHub</a>
+      </article>
+
+      <article class="project">
+        <h3>CommunityHub team app</h3>
+        <p>A team project with login and register, a responsive layout and a posts feature, built in slices and reviewed through pull requests.</p>
+        <p class="stack">React, Git, GitHub</p>
+        <a href="https://github.com/gracesaigilu/iyf-s12-communityhub-team-gracesaigilu">View the code on GitHub</a>
+      </article>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hello? Find me on <a href="https://github.com/gracesaigilu">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Grace Kaisai Saigilu</footer>
+</div>
+</body>
+</html>
