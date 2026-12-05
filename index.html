@@ -1,4 +1,4 @@
-9<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -63,7 +63,7 @@
   .about-grid { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 20px; }
   .about-grid img {
     width: 120px; height: 120px; flex-shrink: 0;
-   object-fit: cover; object-position: center 10%; border-radius: 50%;
+    object-fit: cover; object-position: center 10%; border-radius: 50%;
     border: 2px solid var(--line);
   }
   .about-grid p { margin: 0; }
@@ -84,6 +84,16 @@
 
   .contact a { color: var(--accent); font-weight: 600; }
   .contact p { margin: 0 0 8px; }
+  .field { display: flex; flex-direction: column; margin-bottom: 14px; }
+  .field label { font-size: 0.9rem; font-weight: 600; margin-bottom: 6px; }
+  .field input {
+    width: 100%; padding: 12px; font: inherit; color: var(--ink);
+    background: transparent; border: 1px solid var(--line); border-radius: 8px;
+  }
+  .field input:focus { outline: 3px solid var(--accent); outline-offset: 1px; }
+  button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; width: 100%; margin: 0; }
+  .direct { margin-top: 20px; }
+
   footer { color: var(--muted); font-size: 0.88rem; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -107,7 +117,7 @@
       <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
 
-        <section id="about">
+    <section id="about">
       <h2>About me</h2>
       <div class="about-grid">
         <img src="IMG-20260630-WA0006.jpg" alt="Photo of Grace Kaisai Saigilu">
@@ -145,15 +155,41 @@
     </section>
 
     <section id="contact" class="contact">
-      <h2>Contact</h2>
-      <p>Want to work together or just say hello? Reach me here:</p>
-      <p>Email: <a href="mailto:kaisaigrace50@gmail.com">kaisaigrace50@gmail.com</a></p>
+      <h2>Send message</h2>
+      <p>Want to work together or just say hello? Fill in the form and your email app will open with the message ready to send.</p>
+      <form id="contact-form">
+        <div class="field">
+          <label for="c-name">Name</label>
+          <input id="c-name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input id="c-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="c-phone">Phone number</label>
+          <input id="c-phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <p class="direct">Or email me directly: <a href="mailto:kaisaigrace50@gmail.com">kaisaigrace50@gmail.com</a></p>
       <p>GitHub: <a href="https://github.com/gracesaigilu">github.com/gracesaigilu</a></p>
     </section>
   </main>
 
   <footer>© 2026 Grace Kaisai Saigilu</footer>
 </div>
+<script>
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('c-name').value.trim();
+    var email = document.getElementById('c-email').value.trim();
+    var phone = document.getElementById('c-phone').value.trim();
+    var subject = 'Portfolio message from ' + name;
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\nPhone number: ' + phone;
+    window.location.href = 'mailto:kaisaigrace50@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+</script>
 </body>
 </html>
 
